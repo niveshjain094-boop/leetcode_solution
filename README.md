@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1920-build-array-from-permutation](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/1920-build-array-from-permutation) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/2085-count-common-words-with-one-occurrence) |
+| [2256-minimum-average-difference](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/2256-minimum-average-difference) |
 | [2399-check-distances-between-same-letters](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/2399-check-distances-between-same-letters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2574-left-and-right-sum-differences](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/2574-left-and-right-sum-differences) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/0560-subarray-sum-equals-k) |
 | [1480-running-sum-of-1d-array](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/1480-running-sum-of-1d-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2256-minimum-average-difference](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/2256-minimum-average-difference) |
 | [2574-left-and-right-sum-differences](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/2574-left-and-right-sum-differences) |
 | [3364-minimum-positive-sum-subarray](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/3364-minimum-positive-sum-subarray) |
 ## Simulation

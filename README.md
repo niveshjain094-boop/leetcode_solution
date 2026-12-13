@@ -186,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0599-minimum-index-sum-of-two-lists](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0821-shortest-distance-to-a-character](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/0821-shortest-distance-to-a-character) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
+| [1844-replace-all-digits-with-characters](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/1844-replace-all-digits-with-characters) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/2124-check-if-all-as-appears-before-all-bs) |

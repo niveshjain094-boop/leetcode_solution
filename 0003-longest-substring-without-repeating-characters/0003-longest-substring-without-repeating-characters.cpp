@@ -5,21 +5,21 @@ public:
         string ans="";
         int max=0;
         for(int i=0 ; i<s.length() ; i++){
-            
-            for(int j=i ; j<s.length() ; j++){
-            if(ans.find(s[j])!= string::npos){
-                   
-                  
-                   break;
+
+            if(ans.find(s[i])!= string::npos){
+                   while (ans.find(s[i])!= string::npos){
+                    ans.erase(0,1);
+                   }
+                   ans+=s[i];
             }
             else{
-                ans+=s[j];
+                ans+=s[i];
             }
-          }
+          
           if(ans.length()>max){
                     max=ans.length();
                    } 
-                    ans.clear();
+                    //ans.clear();
         }
         return max;
     }

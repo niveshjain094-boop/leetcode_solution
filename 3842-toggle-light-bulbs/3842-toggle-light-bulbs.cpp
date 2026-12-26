@@ -12,6 +12,9 @@ public:
     //    }
     //    sort(ans.begin(),ans.end());
     //       return ans;
+
+
+    // optimized 
     if(bulbs.size()==1) return {bulbs[0]};
    sort(bulbs.begin(),bulbs.end());
     int curr=bulbs[0];

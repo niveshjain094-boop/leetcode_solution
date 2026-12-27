@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1920-build-array-from-permutation](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/1920-build-array-from-permutation) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3411-maximum-subarray-with-equal-products](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3894-traffic-signal-color](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -214,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2399-check-distances-between-same-letters](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/2399-check-distances-between-same-letters) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/3894-traffic-signal-color) |
 | [4106-find-mismatched-segments-between-two-strings](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/4106-find-mismatched-segments-between-two-strings) |
 ## Queue
 |  |

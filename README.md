@@ -205,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/0387-first-unique-character-in-a-string) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/0599-minimum-index-sum-of-two-lists) |
+| [0709-to-lower-case](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/0709-to-lower-case) |
 | [0821-shortest-distance-to-a-character](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/0821-shortest-distance-to-a-character) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1844-replace-all-digits-with-characters](https://github.com/niveshjain094-boop/leetcode_solution/tree/master/1844-replace-all-digits-with-characters) |
